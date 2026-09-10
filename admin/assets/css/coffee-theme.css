@@ -1,0 +1,511 @@
+/* ========================================
+   COFFEE SHOP ADMIN THEME
+   Modern brown coffee color scheme
+   ======================================== */
+
+:root {
+    --coffee-primary: #8B6F47;
+    --coffee-dark: #5c4536;
+    --coffee-darker: #3d2e22;
+    --coffee-light: #a68968;
+    --coffee-lighter: #d4c4b0;
+    --coffee-cream: #f5f0e8;
+}
+
+/* ========================================
+   BUTTONS
+   ======================================== */
+.btn-primary,
+.btn-info {
+    background: linear-gradient(135deg, var(--coffee-primary) 0%, var(--coffee-dark) 100%) !important;
+    border-color: var(--coffee-dark) !important;
+    color: #fff !important;
+}
+
+.btn-primary:hover,
+.btn-info:hover {
+    background: linear-gradient(135deg, var(--coffee-dark) 0%, var(--coffee-darker) 100%) !important;
+    border-color: var(--coffee-darker) !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(92, 69, 54, 0.3);
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #28a745 0%, #218838 100%) !important;
+    border-color: #218838 !important;
+}
+
+.btn-success:hover {
+    background: linear-gradient(135deg, #218838 0%, #1e7e34 100%) !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(40, 167, 69, 0.3);
+}
+
+.btn-outline-primary {
+    color: var(--coffee-primary) !important;
+    border-color: var(--coffee-primary) !important;
+    background: transparent !important;
+}
+
+.btn-outline-primary:hover {
+    background: var(--coffee-primary) !important;
+    border-color: var(--coffee-primary) !important;
+    color: #fff !important;
+}
+
+.btn-outline-danger {
+    color: #dc3545 !important;
+    border-color: #dc3545 !important;
+    background: transparent !important;
+}
+
+.btn-outline-danger:hover {
+    background: #dc3545 !important;
+    border-color: #dc3545 !important;
+    color: #fff !important;
+}
+
+.btn-outline-info {
+    color: #17a2b8 !important;
+    border-color: #17a2b8 !important;
+    background: transparent !important;
+}
+
+.btn-outline-info:hover {
+    background: #17a2b8 !important;
+    border-color: #17a2b8 !important;
+    color: #fff !important;
+}
+
+.btn-outline-secondary {
+    color: #6c757d !important;
+    border-color: #6c757d !important;
+    background: transparent !important;
+}
+
+.btn-outline-secondary:hover {
+    background: #6c757d !important;
+    border-color: #6c757d !important;
+    color: #fff !important;
+}
+
+/* ========================================
+   CARDS
+   ======================================== */
+.card {
+    border: 1px solid #e0d5c7;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.card-header {
+    background: linear-gradient(135deg, var(--coffee-cream) 0%, #fff 100%);
+    border-bottom: 2px solid var(--coffee-lighter);
+    font-weight: 600;
+    color: var(--coffee-darker);
+}
+
+.card-title {
+    color: var(--coffee-darker) !important;
+    font-weight: 600;
+}
+
+/* ========================================
+   TABLES
+   ======================================== */
+.table {
+    color: #333;
+}
+
+.table thead.thead-dark {
+    background: linear-gradient(135deg, var(--coffee-dark) 0%, var(--coffee-darker) 100%) !important;
+    color: #fff !important;
+}
+
+.table thead.thead-dark th {
+    background: transparent !important;
+    border-color: var(--coffee-darker) !important;
+    color: #fff !important;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+.table thead.thead-dark th a {
+    color: #fff !important;
+    text-decoration: none;
+}
+
+.table thead.thead-dark th a:hover {
+    color: var(--coffee-lighter) !important;
+}
+
+.table thead th {
+    background: linear-gradient(135deg, var(--coffee-dark) 0%, var(--coffee-darker) 100%) !important;
+    color: #fff !important;
+    border-color: var(--coffee-darker) !important;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(139, 111, 71, 0.05);
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(139, 111, 71, 0.1);
+}
+
+.table-bordered {
+    border-color: #e0d5c7;
+}
+
+.table-bordered td,
+.table-bordered th {
+    border-color: #e0d5c7;
+}
+
+/* ========================================
+   BADGES
+   ======================================== */
+.badge-primary {
+    background: var(--coffee-primary) !important;
+    color: #fff;
+}
+
+.badge-warning {
+    background: #ffc107 !important;
+    color: #333;
+}
+
+.badge-success {
+    background: #28a745 !important;
+    color: #fff;
+}
+
+.badge-danger {
+    background: #dc3545 !important;
+    color: #fff;
+}
+
+.badge-info {
+    background: #17a2b8 !important;
+    color: #fff;
+}
+
+.badge-secondary {
+    background: #6c757d !important;
+    color: #fff;
+}
+
+/* ========================================
+   FORMS
+   ======================================== */
+.form-control:focus {
+    border-color: var(--coffee-primary);
+    box-shadow: 0 0 0 0.2rem rgba(139, 111, 71, 0.25);
+}
+
+.form-control {
+    border-color: #d4c4b0;
+}
+
+.input-group-text {
+    background-color: var(--coffee-cream);
+    border-color: #d4c4b0;
+    color: var(--coffee-dark);
+}
+
+select.form-control {
+    cursor: pointer;
+}
+
+/* ========================================
+   MODALS
+   ======================================== */
+.modal-header {
+    background: linear-gradient(135deg, var(--coffee-primary) 0%, var(--coffee-dark) 100%);
+    color: #fff;
+    border-bottom: none;
+}
+
+.modal-title {
+    color: #fff !important;
+    font-weight: 600;
+}
+
+.modal-header .close {
+    color: #fff;
+    opacity: 0.8;
+    text-shadow: none;
+}
+
+.modal-header .close:hover {
+    opacity: 1;
+}
+
+.modal-content {
+    border-radius: 8px;
+    border: none;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.modal-body {
+    padding: 1.5rem;
+}
+
+.modal-footer {
+    border-top: 1px solid #e0d5c7;
+}
+
+/* ========================================
+   BREADCRUMBS
+   ======================================== */
+.breadcrumbs {
+    background: linear-gradient(135deg, var(--coffee-cream) 0%, #fff 100%);
+    padding: 1rem 0;
+    border-bottom: 2px solid var(--coffee-lighter);
+}
+
+.page-title h1 {
+    color: var(--coffee-darker);
+    font-weight: 600;
+    margin: 0;
+}
+
+.breadcrumb {
+    background: transparent;
+    margin: 0;
+}
+
+.breadcrumb-item a {
+    color: var(--coffee-primary);
+    text-decoration: none;
+}
+
+.breadcrumb-item a:hover {
+    color: var(--coffee-dark);
+    text-decoration: underline;
+}
+
+.breadcrumb-item.active {
+    color: var(--coffee-dark);
+}
+
+/* ========================================
+   ALERTS
+   ======================================== */
+.alert {
+    border-radius: 6px;
+    border-left: 4px solid;
+}
+
+.alert-info {
+    background-color: #e8f4f8;
+    border-left-color: #17a2b8;
+    color: #0c5460;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    border-left-color: #28a745;
+    color: #155724;
+}
+
+.alert-warning {
+    background-color: #fff3cd;
+    border-left-color: #ffc107;
+    color: #856404;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    border-left-color: #dc3545;
+    color: #721c24;
+}
+
+/* ========================================
+   PAGINATION
+   ======================================== */
+.pagination .page-link {
+    color: var(--coffee-primary);
+    border-color: #d4c4b0;
+}
+
+.pagination .page-link:hover {
+    background-color: var(--coffee-cream);
+    border-color: var(--coffee-primary);
+    color: var(--coffee-dark);
+}
+
+.pagination .page-item.active .page-link {
+    background-color: var(--coffee-primary);
+    border-color: var(--coffee-primary);
+    color: #fff;
+}
+
+/* ========================================
+   STATISTICS CARDS
+   ======================================== */
+.card.bg-primary {
+    background: linear-gradient(135deg, var(--coffee-primary) 0%, var(--coffee-dark) 100%) !important;
+}
+
+.card.bg-success {
+    background: linear-gradient(135deg, #28a745 0%, #218838 100%) !important;
+}
+
+.card.bg-info {
+    background: linear-gradient(135deg, #17a2b8 0%, #138496 100%) !important;
+}
+
+.card.bg-warning {
+    background: linear-gradient(135deg, #ffc107 0%, #e0a800 100%) !important;
+}
+
+/* ========================================
+   CUSTOM ENHANCEMENTS
+   ======================================== */
+.text-muted {
+    color: #6c757d !important;
+}
+
+.text-primary {
+    color: var(--coffee-primary) !important;
+}
+
+.bg-light {
+    background-color: var(--coffee-cream) !important;
+}
+
+/* Smooth transitions */
+.btn,
+.card,
+.form-control,
+.badge {
+    transition: all 0.3s ease;
+}
+
+/* Image thumbnails */
+.img-thumbnail {
+    border-color: var(--coffee-lighter);
+    padding: 0.25rem;
+    background-color: #fff;
+}
+
+/* Nav tabs */
+.nav-tabs .nav-link {
+    color: var(--coffee-dark);
+    border-color: transparent;
+}
+
+.nav-tabs .nav-link:hover {
+    border-color: var(--coffee-lighter);
+    color: var(--coffee-primary);
+}
+
+.nav-tabs .nav-link.active {
+    color: var(--coffee-darker);
+    background-color: #fff;
+    border-color: var(--coffee-lighter) var(--coffee-lighter) #fff;
+    font-weight: 600;
+}
+
+/* DataTables styling */
+.dataTables_wrapper .dataTables_length select,
+.dataTables_wrapper .dataTables_filter input {
+    border-color: #d4c4b0;
+}
+
+.dataTables_wrapper .dataTables_length select:focus,
+.dataTables_wrapper .dataTables_filter input:focus {
+    border-color: var(--coffee-primary);
+    box-shadow: 0 0 0 0.2rem rgba(139, 111, 71, 0.25);
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current {
+    background: var(--coffee-primary) !important;
+    border-color: var(--coffee-primary) !important;
+    color: #fff !important;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+    background: var(--coffee-light) !important;
+    border-color: var(--coffee-light) !important;
+    color: #fff !important;
+}
+
+/* DataTables header styling */
+table.dataTable thead th,
+table.dataTable thead td {
+    background: linear-gradient(135deg, var(--coffee-dark) 0%, var(--coffee-darker) 100%) !important;
+    color: #fff !important;
+    border-color: var(--coffee-darker) !important;
+}
+
+table.dataTable.table-striped tbody tr.odd {
+    background-color: rgba(139, 111, 71, 0.05);
+}
+
+table.dataTable.table-striped tbody tr.even {
+    background-color: #fff;
+}
+
+table.dataTable tbody tr:hover {
+    background-color: rgba(139, 111, 71, 0.1) !important;
+}
+
+/* Chart.js canvas container */
+canvas {
+    max-width: 100%;
+}
+
+/* Status indicators */
+.status-indicator {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.status-indicator.active {
+    background-color: #28a745;
+}
+
+.status-indicator.inactive {
+    background-color: #dc3545;
+}
+
+.status-indicator.pending {
+    background-color: #ffc107;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .card-header {
+        font-size: 0.95rem;
+    }
+    
+    .btn-sm {
+        font-size: 0.8rem;
+        padding: 0.25rem 0.5rem;
+    }
+    
+    .table {
+        font-size: 0.85rem;
+    }
+}
+
+/* Print styles */
+@media print {
+    .btn,
+    .breadcrumbs,
+    .card-header .float-right {
+        display: none !important;
+    }
+}

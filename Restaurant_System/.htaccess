@@ -1,0 +1,16 @@
+# Enable rewrite engine
+RewriteEngine On
+
+# Set base directory
+RewriteBase /
+
+# Allow direct access to existing files
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# If accessing root without specifying a file, go to home.php
+RewriteRule ^$ home.php [L]
+
+# Otherwise, continue to index.php for normal routing
+RewriteRule . index.php [L] 

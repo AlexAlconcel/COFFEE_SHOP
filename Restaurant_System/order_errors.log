@@ -1,0 +1,26 @@
+2026-05-08 23:33:21 - Starting order process
+2026-05-08 23:33:21 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-08 23:33:21 - Prepared order: Order #ORD-1778276001-12, Status: pending, Payment: pending, Total: 120
+2026-05-08 23:33:21 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1778276001-12', 'pending', 'cash_on_delivery', 'pending', '120', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Other', '', NOW())
+2026-05-08 23:33:21 - Order created with ID: 69
+2026-05-08 23:33:21 - Item query: INSERT INTO order_items (order_id, menu_id, price, quantity) 
+                        VALUES ('69', '100', '70.00', '1')
+2026-05-08 23:33:21 - Transaction committed successfully
+2026-05-08 23:33:21 - Success: Order placed successfully! Order ID: 69 - Redirecting to: order_confirmation.php?order_id=69
+2026-05-09 00:28:55 - Starting order process
+2026-05-09 00:28:55 - Input data: User ID: 12, Payment: paypal, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-09 00:28:55 - Prepared order: Order #ORD-1778279335-12, Status: processing, Payment: paid, Total: 130
+2026-05-09 00:28:55 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1778279335-12', 'processing', 'paypal', 'paid', '130', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Other', '', NOW())
+2026-05-09 00:28:55 - Order created with ID: 70
+2026-05-09 00:28:55 - Item query: INSERT INTO order_items (order_id, menu_id, price, quantity) 
+                        VALUES ('70', '99', '80.00', '1')
+2026-05-09 00:28:55 - Transaction committed successfully
+2026-05-09 00:28:55 - Success: Order placed successfully! Order ID: 70 - Redirecting to: paypal_checkout.php?order_id=70

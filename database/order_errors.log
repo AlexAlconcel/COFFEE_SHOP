@@ -1,0 +1,242 @@
+2025-06-11 00:28:35 - Starting order process
+2025-06-11 00:28:35 - Input data: User ID: 9, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gerald.eleserio@cvsu.ph.edu
+2025-06-11 00:28:35 - Prepared order: Order #ORD-1749594515-9, Status: pending, Payment: pending, Total: 270
+2025-06-11 00:28:35 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('9', 'ORD-1749594515-9', 'pending', 'cash_on_delivery', 'pending', '270', 
+                        'Gerald Eleserio', 'gerald.eleserio@cvsu.ph.edu', '09946820585', 'dyan', 'dasma', 'cavite', '4114', 'Other', '', NOW())
+2025-06-11 00:28:35 - Order created with ID: 59
+2025-06-11 00:28:35 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('59', '33', '220.00', '1')
+2025-06-11 00:28:35 - Transaction committed successfully
+2025-06-11 00:28:35 - Success: Order placed successfully! Order ID: 59 - Redirecting to: order_confirmation.php?order_id=59
+2025-06-11 00:30:38 - Starting order process
+2025-06-11 00:30:38 - Input data: User ID: 9, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gerald.eleserio@cvsu.ph.edu
+2025-06-11 00:30:38 - Prepared order: Order #ORD-1749594638-9, Status: pending, Payment: pending, Total: 190
+2025-06-11 00:30:38 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('9', 'ORD-1749594638-9', 'pending', 'cash_on_delivery', 'pending', '190', 
+                        'Gerald Eleserio', 'gerald.eleserio@cvsu.ph.edu', '09946820585', 'dyan', 'dasma', 'cavite', '4114', 'Other', '', NOW())
+2025-06-11 00:30:38 - Order created with ID: 60
+2025-06-11 00:30:38 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('60', '22', '140.00', '1')
+2025-06-11 00:30:38 - Transaction committed successfully
+2025-06-11 00:30:38 - Success: Order placed successfully! Order ID: 60 - Redirecting to: order_confirmation.php?order_id=60
+2025-06-11 00:31:56 - Starting order process
+2025-06-11 00:31:56 - Input data: User ID: 9, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gerald.eleserio@cvsu.ph.edu
+2025-06-11 00:31:56 - Prepared order: Order #ORD-1749594716-9, Status: pending, Payment: pending, Total: 190
+2025-06-11 00:31:56 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('9', 'ORD-1749594716-9', 'pending', 'cash_on_delivery', 'pending', '190', 
+                        'Gerald Eleserio', 'gerald.eleserio@cvsu.ph.edu', '09946820585', 'dyan', 'dasma', 'cavite', '4114', 'Other', '', NOW())
+2025-06-11 00:31:56 - Order created with ID: 61
+2025-06-11 00:31:56 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('61', '22', '140.00', '1')
+2025-06-11 00:31:56 - Transaction committed successfully
+2025-06-11 00:31:56 - Success: Order placed successfully! Order ID: 61 - Redirecting to: order_confirmation.php?order_id=61
+2025-06-11 00:32:38 - Starting order process
+2025-06-11 00:32:38 - Input data: User ID: 9, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gerald.eleserio@cvsu.ph.edu
+2025-06-11 00:32:38 - Prepared order: Order #ORD-1749594758-9, Status: pending, Payment: pending, Total: 190
+2025-06-11 00:32:38 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('9', 'ORD-1749594758-9', 'pending', 'cash_on_delivery', 'pending', '190', 
+                        'Gerald Eleserio', 'gerald.eleserio@cvsu.ph.edu', '09946820585', 'dyan', 'dasma', 'cavite', '4114', 'Other', '', NOW())
+2025-06-11 00:32:38 - Order created with ID: 62
+2025-06-11 00:32:38 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('62', '22', '140.00', '1')
+2025-06-11 00:32:38 - Transaction committed successfully
+2025-06-11 00:32:38 - Success: Order placed successfully! Order ID: 62 - Redirecting to: order_confirmation.php?order_id=62
+2025-06-11 00:33:25 - Starting order process
+2025-06-11 00:33:25 - Input data: User ID: 9, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gerald.eleserio@cvsu.ph.edu
+2025-06-11 00:33:25 - Prepared order: Order #ORD-1749594805-9, Status: pending, Payment: pending, Total: 280
+2025-06-11 00:33:25 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('9', 'ORD-1749594805-9', 'pending', 'cash_on_delivery', 'pending', '280', 
+                        'Gerald Eleserio', 'gerald.eleserio@cvsu.ph.edu', '09946820585', 'dyan', 'dasma', 'cavite', '4114', 'Other', '', NOW())
+2025-06-11 00:33:25 - Order created with ID: 63
+2025-06-11 00:33:25 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('63', '25', '230.00', '1')
+2025-06-11 00:33:25 - Transaction committed successfully
+2025-06-11 00:33:25 - Success: Order placed successfully! Order ID: 63 - Redirecting to: order_confirmation.php?order_id=63
+2025-06-11 00:36:52 - Starting order process
+2025-06-11 00:36:52 - Input data: User ID: 9, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gerald.eleserio@cvsu.ph.edu
+2025-06-11 00:36:52 - Prepared order: Order #ORD-1749595012-9, Status: pending, Payment: pending, Total: 190
+2025-06-11 00:36:52 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('9', 'ORD-1749595012-9', 'pending', 'cash_on_delivery', 'pending', '190', 
+                        'Gerald Eleserio', 'gerald.eleserio@cvsu.ph.edu', '09946820585', 'dyan', 'dasma', 'cavite', '4114', 'Other', '', NOW())
+2025-06-11 00:36:52 - Order created with ID: 64
+2025-06-11 00:36:52 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('64', '22', '140.00', '1')
+2025-06-11 00:36:52 - Transaction committed successfully
+2025-06-11 00:36:52 - Success: Order placed successfully! Order ID: 64 - Redirecting to: order_confirmation.php?order_id=64
+2025-06-11 00:38:09 - Starting order process
+2025-06-11 00:38:09 - Input data: User ID: 9, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gerald.eleserio@cvsu.ph.edu
+2025-06-11 00:38:09 - Prepared order: Order #ORD-1749595089-9, Status: pending, Payment: pending, Total: 310
+2025-06-11 00:38:09 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('9', 'ORD-1749595089-9', 'pending', 'cash_on_delivery', 'pending', '310', 
+                        'Gerald Eleserio', 'gerald.eleserio@cvsu.ph.edu', '09946820585', 'dyan', 'dasma', 'cavite', '4114', 'Other', '', NOW())
+2025-06-11 00:38:09 - Order created with ID: 65
+2025-06-11 00:38:09 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('65', '22', '140.00', '1')
+2025-06-11 00:38:09 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('65', '46', '120.00', '1')
+2025-06-11 00:38:09 - Transaction committed successfully
+2025-06-11 00:38:09 - Success: Order placed successfully! Order ID: 65 - Redirecting to: order_confirmation.php?order_id=65
+2025-06-11 00:42:34 - Starting order process
+2025-06-11 00:42:34 - Input data: User ID: 9, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gerald.eleserio@cvsu.ph.edu
+2025-06-11 00:42:34 - Prepared order: Order #ORD-1749595354-9, Status: pending, Payment: pending, Total: 190
+2025-06-11 00:42:34 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('9', 'ORD-1749595354-9', 'pending', 'cash_on_delivery', 'pending', '190', 
+                        'Gerald Eleserio', 'gerald.eleserio@cvsu.ph.edu', '09946820585', 'dyan', 'dasma', 'cavite', '4114', 'Other', '', NOW())
+2025-06-11 00:42:34 - Order created with ID: 66
+2025-06-11 00:42:34 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('66', '22', '140.00', '1')
+2025-06-11 00:42:34 - Transaction committed successfully
+2025-06-11 00:42:34 - Success: Order placed successfully! Order ID: 66 - Redirecting to: order_confirmation.php?order_id=66
+2025-06-11 00:43:05 - Starting order process
+2025-06-11 00:43:05 - Input data: User ID: 9, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gerald.eleserio@cvsu.ph.edu
+2025-06-11 00:43:05 - Prepared order: Order #ORD-1749595385-9, Status: pending, Payment: pending, Total: 370
+2025-06-11 00:43:05 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('9', 'ORD-1749595385-9', 'pending', 'cash_on_delivery', 'pending', '370', 
+                        'Gerald Eleserio', 'gerald.eleserio@cvsu.ph.edu', '09946820585', 'dyan', 'dasma', 'cavite', '4114', 'Other', '', NOW())
+2025-06-11 00:43:05 - Order created with ID: 67
+2025-06-11 00:43:05 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('67', '46', '120.00', '1')
+2025-06-11 00:43:05 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('67', '16', '100.00', '2')
+2025-06-11 00:43:05 - Insufficient stock for Bruschetta. Only 1 available.
+2025-06-11 00:43:05 - ERROR: Insufficient stock for Bruschetta. Only 1 available.
+2025-06-11 00:43:33 - Starting order process
+2025-06-11 00:43:33 - Input data: User ID: 9, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gerald.eleserio@cvsu.ph.edu
+2025-06-11 00:43:33 - Prepared order: Order #ORD-1749595413-9, Status: pending, Payment: pending, Total: 520
+2025-06-11 00:43:33 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('9', 'ORD-1749595413-9', 'pending', 'cash_on_delivery', 'pending', '520', 
+                        'Gerald Eleserio', 'gerald.eleserio@cvsu.ph.edu', '09946820585', 'dyan', 'dasma', 'cavite', '4114', 'Other', '', NOW())
+2025-06-11 00:43:33 - Order created with ID: 68
+2025-06-11 00:43:33 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('68', '46', '120.00', '2')
+2025-06-11 00:43:33 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('68', '25', '230.00', '1')
+2025-06-11 00:43:33 - Transaction committed successfully
+2025-06-11 00:43:33 - Success: Order placed successfully! Order ID: 68 - Redirecting to: order_confirmation.php?order_id=68
+2025-06-11 00:44:03 - Starting order process
+2025-06-11 00:44:03 - Input data: User ID: 9, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gerald.eleserio@cvsu.ph.edu
+2025-06-11 00:44:03 - Prepared order: Order #ORD-1749595443-9, Status: pending, Payment: pending, Total: 170
+2025-06-11 00:44:03 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('9', 'ORD-1749595443-9', 'pending', 'cash_on_delivery', 'pending', '170', 
+                        'Gerald Eleserio', 'gerald.eleserio@cvsu.ph.edu', '09946820585', 'dyan', 'dasma', 'cavite', '4114', 'Other', '', NOW())
+2025-06-11 00:44:03 - Order created with ID: 69
+2025-06-11 00:44:03 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('69', '46', '120.00', '1')
+2025-06-11 00:44:03 - Transaction committed successfully
+2025-06-11 00:44:03 - Success: Order placed successfully! Order ID: 69 - Redirecting to: order_confirmation.php?order_id=69
+2025-06-11 00:44:32 - Starting order process
+2025-06-11 00:44:32 - Input data: User ID: 9, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gerald.eleserio@cvsu.ph.edu
+2025-06-11 00:44:32 - Prepared order: Order #ORD-1749595472-9, Status: pending, Payment: pending, Total: 190
+2025-06-11 00:44:32 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('9', 'ORD-1749595472-9', 'pending', 'cash_on_delivery', 'pending', '190', 
+                        'Gerald Eleserio', 'gerald.eleserio@cvsu.ph.edu', '09946820585', 'dyan', 'dasma', 'cavite', '4114', 'Other', '', NOW())
+2025-06-11 00:44:32 - Order created with ID: 70
+2025-06-11 00:44:32 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('70', '22', '140.00', '1')
+2025-06-11 00:44:32 - Transaction committed successfully
+2025-06-11 00:44:32 - Success: Order placed successfully! Order ID: 70 - Redirecting to: order_confirmation.php?order_id=70
+2025-06-11 00:44:43 - Starting order process
+2025-06-11 00:44:43 - Input data: User ID: 9, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gerald.eleserio@cvsu.ph.edu
+2025-06-11 00:44:43 - Prepared order: Order #ORD-1749595483-9, Status: pending, Payment: pending, Total: 280
+2025-06-11 00:44:43 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('9', 'ORD-1749595483-9', 'pending', 'cash_on_delivery', 'pending', '280', 
+                        'Gerald Eleserio', 'gerald.eleserio@cvsu.ph.edu', '09946820585', 'dyan', 'dasma', 'cavite', '4114', 'Other', '', NOW())
+2025-06-11 00:44:43 - Order created with ID: 71
+2025-06-11 00:44:43 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('71', '25', '230.00', '1')
+2025-06-11 00:44:43 - Transaction committed successfully
+2025-06-11 00:44:43 - Success: Order placed successfully! Order ID: 71 - Redirecting to: order_confirmation.php?order_id=71
+2025-06-11 00:44:54 - Starting order process
+2025-06-11 00:44:54 - Input data: User ID: 9, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gerald.eleserio@cvsu.ph.edu
+2025-06-11 00:44:54 - Prepared order: Order #ORD-1749595494-9, Status: pending, Payment: pending, Total: 280
+2025-06-11 00:44:54 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('9', 'ORD-1749595494-9', 'pending', 'cash_on_delivery', 'pending', '280', 
+                        'Gerald Eleserio', 'gerald.eleserio@cvsu.ph.edu', '09946820585', 'dyan', 'dasma', 'cavite', '4114', 'Other', '', NOW())
+2025-06-11 00:44:54 - Order created with ID: 72
+2025-06-11 00:44:54 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('72', '25', '230.00', '1')
+2025-06-11 00:44:54 - Transaction committed successfully
+2025-06-11 00:44:54 - Success: Order placed successfully! Order ID: 72 - Redirecting to: order_confirmation.php?order_id=72
+2025-06-11 00:45:19 - Starting order process
+2025-06-11 00:45:19 - Input data: User ID: 9, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gerald.eleserio@cvsu.ph.edu
+2025-06-11 00:45:19 - Prepared order: Order #ORD-1749595519-9, Status: pending, Payment: pending, Total: 510
+2025-06-11 00:45:19 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('9', 'ORD-1749595519-9', 'pending', 'cash_on_delivery', 'pending', '510', 
+                        'Gerald Eleserio', 'gerald.eleserio@cvsu.ph.edu', '09946820585', 'dyan', 'dasma', 'cavite', '4114', 'Other', '', NOW())
+2025-06-11 00:45:19 - Order created with ID: 73
+2025-06-11 00:45:19 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('73', '25', '230.00', '2')
+2025-06-11 00:45:19 - Transaction committed successfully
+2025-06-11 00:45:19 - Success: Order placed successfully! Order ID: 73 - Redirecting to: order_confirmation.php?order_id=73
+2025-06-11 00:46:16 - Starting order process
+2025-06-11 00:46:16 - Input data: User ID: 9, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gerald.eleserio@cvsu.ph.edu
+2025-06-11 00:46:16 - Prepared order: Order #ORD-1749595576-9, Status: pending, Payment: pending, Total: 400
+2025-06-11 00:46:16 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('9', 'ORD-1749595576-9', 'pending', 'cash_on_delivery', 'pending', '400', 
+                        'Gerald Eleserio', 'gerald.eleserio@cvsu.ph.edu', '09946820585', 'dyan', 'dasma', 'cavite', '4114', 'Other', '', NOW())
+2025-06-11 00:46:16 - Order created with ID: 74
+2025-06-11 00:46:16 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('74', '49', '70.00', '1')
+2025-06-11 00:46:16 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('74', '22', '140.00', '2')
+2025-06-11 00:46:16 - Transaction committed successfully
+2025-06-11 00:46:16 - Success: Order placed successfully! Order ID: 74 - Redirecting to: order_confirmation.php?order_id=74
+2025-06-11 00:46:27 - Starting order process
+2025-06-11 00:46:27 - Input data: User ID: 9, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gerald.eleserio@cvsu.ph.edu
+2025-06-11 00:46:27 - Prepared order: Order #ORD-1749595587-9, Status: pending, Payment: pending, Total: 190
+2025-06-11 00:46:27 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('9', 'ORD-1749595587-9', 'pending', 'cash_on_delivery', 'pending', '190', 
+                        'Gerald Eleserio', 'gerald.eleserio@cvsu.ph.edu', '09946820585', 'dyan', 'dasma', 'cavite', '4114', 'Other', '', NOW())
+2025-06-11 00:46:27 - Order created with ID: 75
+2025-06-11 00:46:27 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('75', '22', '140.00', '1')
+2025-06-11 00:46:27 - Transaction committed successfully
+2025-06-11 00:46:27 - Success: Order placed successfully! Order ID: 75 - Redirecting to: order_confirmation.php?order_id=75
+2025-06-11 00:53:06 - Starting order process
+2025-06-11 00:53:06 - Input data: User ID: 9, Payment: paypal, Name: Gerald Eleserio, Email: gerald.eleserio@cvsu.ph.edu
+2025-06-11 00:53:06 - Prepared order: Order #ORD-1749595986-9, Status: processing, Payment: paid, Total: 330
+2025-06-11 00:53:06 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('9', 'ORD-1749595986-9', 'processing', 'paypal', 'paid', '330', 
+                        'Gerald Eleserio', 'gerald.eleserio@cvsu.ph.edu', '09946820585', 'dyan', 'dasma', 'cavite', '4114', 'Other', '', NOW())
+2025-06-11 00:53:06 - Order created with ID: 76
+2025-06-11 00:53:06 - Item query: INSERT INTO order_items (order_id, food_id, price, quantity) 
+                        VALUES ('76', '22', '140.00', '2')
+2025-06-11 00:53:06 - Transaction committed successfully
+2025-06-11 00:53:06 - Success: Order placed successfully! Order ID: 76 - Redirecting to: paypal_checkout.php?order_id=76

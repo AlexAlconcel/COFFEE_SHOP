@@ -1,0 +1,1134 @@
+2026-05-08 23:33:21 - Starting order process
+2026-05-08 23:33:21 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-08 23:33:21 - Prepared order: Order #ORD-1778276001-12, Status: pending, Payment: pending, Total: 120
+2026-05-08 23:33:21 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1778276001-12', 'pending', 'cash_on_delivery', 'pending', '120', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Other', '', NOW())
+2026-05-08 23:33:21 - Order created with ID: 69
+2026-05-08 23:33:21 - Item query: INSERT INTO order_items (order_id, menu_id, price, quantity) 
+                        VALUES ('69', '100', '70.00', '1')
+2026-05-08 23:33:21 - Transaction committed successfully
+2026-05-08 23:33:21 - Success: Order placed successfully! Order ID: 69 - Redirecting to: order_confirmation.php?order_id=69
+2026-05-09 00:28:55 - Starting order process
+2026-05-09 00:28:55 - Input data: User ID: 12, Payment: paypal, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-09 00:28:55 - Prepared order: Order #ORD-1778279335-12, Status: processing, Payment: paid, Total: 130
+2026-05-09 00:28:55 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1778279335-12', 'processing', 'paypal', 'paid', '130', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Other', '', NOW())
+2026-05-09 00:28:55 - Order created with ID: 70
+2026-05-09 00:28:55 - Item query: INSERT INTO order_items (order_id, menu_id, price, quantity) 
+                        VALUES ('70', '99', '80.00', '1')
+2026-05-09 00:28:55 - Transaction committed successfully
+2026-05-09 00:28:55 - Success: Order placed successfully! Order ID: 70 - Redirecting to: paypal_checkout.php?order_id=70
+2026-05-11 11:58:43 - Starting order process
+2026-05-11 11:58:43 - Input data: User ID: 0, Payment: paypal, Name: Emart Salazar, Email: alexander.alconcel@cvsu.edu.ph
+2026-05-11 11:58:43 - Prepared order: Order #ORD-1778493523-0, Status: processing, Payment: paid, Total: 199
+2026-05-11 11:58:43 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('0', 'ORD-1778493523-0', 'processing', 'paypal', 'paid', '199', 
+                        'Emart Salazar', 'alexander.alconcel@cvsu.edu.ph', '09182289011', 'dyan', 'dasma', 'cavite', '4114', 'USA', 'ssss', NOW())
+2026-05-11 11:58:43 - Order created with ID: 71
+2026-05-11 11:58:43 - Item query: INSERT INTO order_items (order_id, menu_id, price, quantity) 
+                        VALUES ('71', '127', '149.00', '1')
+2026-05-11 11:58:43 - Transaction committed successfully
+2026-05-11 11:58:43 - Success: Order placed successfully! Order ID: 71 - Redirecting to: paypal_checkout.php?order_id=71
+2026-05-11 11:59:45 - Starting order process
+2026-05-11 11:59:45 - Input data: User ID: 0, Payment: cash_on_delivery, Name: Emart Salazar, Email: alexander.alconcel@cvsu.edu.ph
+2026-05-11 11:59:45 - Prepared order: Order #ORD-1778493585-0, Status: pending, Payment: pending, Total: 388
+2026-05-11 11:59:45 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('0', 'ORD-1778493585-0', 'pending', 'cash_on_delivery', 'pending', '388', 
+                        'Emart Salazar', 'alexander.alconcel@cvsu.edu.ph', '09182289011', 'dyan', 'dasma', 'cavite', '4114', 'USA', '', NOW())
+2026-05-11 11:59:45 - Order created with ID: 72
+2026-05-11 11:59:45 - Item query: INSERT INTO order_items (order_id, menu_id, price, quantity) 
+                        VALUES ('72', '124', '169.00', '2')
+2026-05-11 11:59:45 - ERROR: Duplicate entry '0' for key 'PRIMARY'
+2026-05-11 11:59:53 - Starting order process
+2026-05-11 11:59:53 - Input data: User ID: 0, Payment: cash_on_delivery, Name: Emart Salazar, Email: alexander.alconcel@cvsu.edu.ph
+2026-05-11 11:59:53 - Prepared order: Order #ORD-1778493593-0, Status: pending, Payment: pending, Total: 388
+2026-05-11 11:59:53 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('0', 'ORD-1778493593-0', 'pending', 'cash_on_delivery', 'pending', '388', 
+                        'Emart Salazar', 'alexander.alconcel@cvsu.edu.ph', '09182289011', 'dyan', 'dasma', 'cavite', '4114', 'USA', '', NOW())
+2026-05-11 11:59:53 - Order created with ID: 73
+2026-05-11 11:59:53 - Item query: INSERT INTO order_items (order_id, menu_id, price, quantity) 
+                        VALUES ('73', '124', '169.00', '2')
+2026-05-11 11:59:53 - ERROR: Duplicate entry '0' for key 'PRIMARY'
+2026-05-11 11:59:55 - Starting order process
+2026-05-11 11:59:55 - Input data: User ID: 0, Payment: cash_on_delivery, Name: Emart Salazar, Email: alexander.alconcel@cvsu.edu.ph
+2026-05-11 11:59:55 - Prepared order: Order #ORD-1778493595-0, Status: pending, Payment: pending, Total: 388
+2026-05-11 11:59:55 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('0', 'ORD-1778493595-0', 'pending', 'cash_on_delivery', 'pending', '388', 
+                        'Emart Salazar', 'alexander.alconcel@cvsu.edu.ph', '09182289011', 'dyan', 'dasma', 'cavite', '4114', 'USA', '', NOW())
+2026-05-11 11:59:55 - Order created with ID: 74
+2026-05-11 11:59:55 - Item query: INSERT INTO order_items (order_id, menu_id, price, quantity) 
+                        VALUES ('74', '124', '169.00', '2')
+2026-05-11 11:59:55 - ERROR: Duplicate entry '0' for key 'PRIMARY'
+2026-05-11 12:01:13 - Starting order process
+2026-05-11 12:01:13 - Input data: User ID: 0, Payment: cash_on_delivery, Name: Emart Salazar, Email: alexander.alconcel@cvsu.edu.ph
+2026-05-11 12:01:13 - Prepared order: Order #ORD-1778493673-0, Status: pending, Payment: pending, Total: 606
+2026-05-11 12:01:13 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('0', 'ORD-1778493673-0', 'pending', 'cash_on_delivery', 'pending', '606', 
+                        'Emart Salazar', 'alexander.alconcel@cvsu.edu.ph', '09182289011', 'dyan', 'dasma', 'cavite', '4114', 'USA', '', NOW())
+2026-05-11 12:01:13 - Order created with ID: 75
+2026-05-11 12:01:13 - Item query: INSERT INTO order_items (order_id, menu_id, price, quantity) 
+                        VALUES ('75', '124', '169.00', '2')
+2026-05-11 12:01:13 - ERROR: Duplicate entry '0' for key 'PRIMARY'
+2026-05-11 12:03:51 - Starting order process
+2026-05-11 12:03:51 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-11 12:03:51 - Prepared order: Order #ORD-1778493831-12, Status: pending, Payment: pending, Total: 129
+2026-05-11 12:03:51 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1778493831-12', 'pending', 'cash_on_delivery', 'pending', '129', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Australia', '', NOW())
+2026-05-11 12:03:51 - Order created with ID: 76
+2026-05-11 12:03:51 - Item query: INSERT INTO order_items (order_id, menu_id, price, quantity) 
+                        VALUES ('76', '111', '79.00', '1')
+2026-05-11 12:03:51 - ERROR: Duplicate entry '0' for key 'PRIMARY'
+2026-05-11 12:07:36 - Starting order process
+2026-05-11 12:07:36 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-11 12:07:36 - Prepared order: Order #ORD-1778494056-12, Status: pending, Payment: pending, Total: 130
+2026-05-11 12:07:36 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1778494056-12', 'pending', 'cash_on_delivery', 'pending', '130', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Other', '', NOW())
+2026-05-11 12:07:36 - Order created with ID: 71
+2026-05-11 12:07:36 - Item query: INSERT INTO order_items (order_id, menu_id, price, quantity) 
+                        VALUES ('71', '99', '80.00', '1')
+2026-05-11 12:07:36 - Transaction committed successfully
+2026-05-11 12:07:36 - Success: Order placed successfully! Order ID: 71 - Redirecting to: order_confirmation.php?order_id=71
+2026-05-11 12:19:29 - Starting order process
+2026-05-11 12:19:29 - Input data: User ID: 13, Payment: cash_on_delivery, Name: Signmund Melo, Email: emarito@gmail.com
+2026-05-11 12:19:29 - Prepared order: Order #ORD-1778494769-13, Status: pending, Payment: pending, Total: 60
+2026-05-11 12:19:29 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('13', 'ORD-1778494769-13', 'pending', 'cash_on_delivery', 'pending', '60', 
+                        'Signmund Melo', 'emarito@gmail.com', '09182289011', 'dyan', 'dasma', 'cavite', '4114', 'USA', '', NOW())
+2026-05-11 12:19:29 - Order created with ID: 72
+2026-05-11 12:19:29 - Item query: INSERT INTO order_items (order_id, menu_id, price, quantity) 
+                        VALUES ('72', '131', '10.00', '1')
+2026-05-11 12:19:29 - Transaction committed successfully
+2026-05-11 12:19:29 - Success: Order placed successfully! Order ID: 72 - Redirecting to: order_confirmation.php?order_id=72
+2026-05-16 08:45:23 - Starting order process
+2026-05-16 08:45:23 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-16 08:45:23 - Prepared order: Order #ORD-1778913923-12, Status: pending, Payment: pending, Total: 199
+2026-05-16 08:45:23 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1778913923-12', 'pending', 'cash_on_delivery', 'pending', '199', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Other', '', NOW())
+2026-05-16 08:45:23 - Order created with ID: 73
+2026-05-16 08:45:23 - Item query: INSERT INTO order_items (order_id, menu_id, price, quantity) 
+                        VALUES ('73', '115', '149.00', '1')
+2026-05-16 08:45:23 - Transaction committed successfully
+2026-05-16 08:45:23 - Success: Order placed successfully! Order ID: 73 - Redirecting to: order_confirmation.php?order_id=73
+2026-05-16 08:47:16 - Starting order process
+2026-05-16 08:47:16 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-16 08:47:16 - Prepared order: Order #ORD-1778914036-12, Status: pending, Payment: pending, Total: 388
+2026-05-16 08:47:16 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1778914036-12', 'pending', 'cash_on_delivery', 'pending', '388', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Other', '', NOW())
+2026-05-16 08:47:16 - Order created with ID: 74
+2026-05-16 08:47:16 - Item query: INSERT INTO order_items (order_id, menu_id, price, quantity) 
+                        VALUES ('74', '124', '169.00', '2')
+2026-05-16 08:47:16 - Transaction committed successfully
+2026-05-16 08:47:16 - Success: Order placed successfully! Order ID: 74 - Redirecting to: order_confirmation.php?order_id=74
+2026-05-16 08:57:42 - Starting order process
+2026-05-16 08:57:42 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-16 08:57:42 - Prepared order: Order #ORD-1778914662-12, Status: pending, Payment: pending, Total: 209
+2026-05-16 08:57:42 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1778914662-12', 'pending', 'cash_on_delivery', 'pending', '209', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-16 08:57:42 - Order created with ID: 75
+2026-05-16 08:57:42 - Item query: INSERT INTO order_items (order_id, menu_id, price, quantity) 
+                        VALUES ('75', '108', '159.00', '1')
+2026-05-16 08:57:42 - Transaction committed successfully
+2026-05-16 08:57:42 - Success: Order placed successfully! Order ID: 75 - Redirecting to: order_confirmation.php?order_id=75
+2026-05-16 10:31:48 - Starting order process
+2026-05-16 10:31:48 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-16 10:31:48 - Prepared order: Order #ORD-1778920308-12, Status: pending, Payment: pending, Total: 221.35
+2026-05-16 10:31:48 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1778920308-12', 'pending', 'cash_on_delivery', 'pending', '221.35', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-16 10:31:48 - Order created with ID: 76
+2026-05-16 10:31:48 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('76', '120', 'medium', '171.35', '1')
+2026-05-16 10:31:48 - Transaction committed successfully
+2026-05-16 10:31:48 - Success: Order placed successfully! Order ID: 76 - Redirecting to: order_confirmation.php?order_id=76
+2026-05-16 10:40:47 - Starting order process
+2026-05-16 10:40:47 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-16 10:40:47 - Prepared order: Order #ORD-1778920847-12, Status: pending, Payment: pending, Total: 1285
+2026-05-16 10:40:47 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1778920847-12', 'pending', 'cash_on_delivery', 'pending', '1285', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-16 10:40:47 - Order created with ID: 77
+2026-05-16 10:40:47 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('77', '112', 'large', '123.5', '10')
+2026-05-16 10:40:47 - Transaction committed successfully
+2026-05-16 10:40:47 - Success: Order placed successfully! Order ID: 77 - Redirecting to: order_confirmation.php?order_id=77
+2026-05-16 10:42:33 - Starting order process
+2026-05-16 10:42:33 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-16 10:42:33 - Prepared order: Order #ORD-1778920953-12, Status: pending, Payment: pending, Total: 3924
+2026-05-16 10:42:33 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1778920953-12', 'pending', 'cash_on_delivery', 'pending', '3924', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-16 10:42:33 - Order created with ID: 78
+2026-05-16 10:42:33 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('78', '127', 'large', '193.7', '20')
+2026-05-16 10:42:33 - Transaction committed successfully
+2026-05-16 10:42:33 - Success: Order placed successfully! Order ID: 78 - Redirecting to: order_confirmation.php?order_id=78
+2026-05-16 10:44:49 - Starting order process
+2026-05-16 10:44:49 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-16 10:44:49 - Prepared order: Order #ORD-1778921089-12, Status: pending, Payment: pending, Total: 243.7
+2026-05-16 10:44:49 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1778921089-12', 'pending', 'cash_on_delivery', 'pending', '243.7', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-16 10:44:49 - Order created with ID: 79
+2026-05-16 10:44:49 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('79', '127', 'large', '193.7', '1')
+2026-05-16 10:44:49 - Transaction committed successfully
+2026-05-16 10:44:49 - Success: Order placed successfully! Order ID: 79 - Redirecting to: order_confirmation.php?order_id=79
+2026-05-16 12:10:00 - Starting order process
+2026-05-16 12:10:00 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-16 12:10:00 - Prepared order: Order #ORD-1778926200-12, Status: pending, Payment: pending, Total: 368
+2026-05-16 12:10:00 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1778926200-12', 'pending', 'cash_on_delivery', 'pending', '368', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-16 12:10:00 - Order created with ID: 80
+2026-05-16 12:10:00 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('80', '108', 'small', '159', '2')
+2026-05-16 12:10:00 - Transaction committed successfully
+2026-05-16 12:10:00 - Success: Order placed successfully! Order ID: 80 - Redirecting to: order_confirmation.php?order_id=80
+2026-05-16 15:25:28 - Starting order process
+2026-05-16 15:25:28 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-16 15:25:28 - Prepared order: Order #ORD-1778937928-12, Status: pending, Payment: pending, Total: 430
+2026-05-16 15:25:28 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1778937928-12', 'pending', 'cash_on_delivery', 'pending', '430', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-16 15:25:28 - Order created with ID: 81
+2026-05-16 15:25:28 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('81', '110', 'medium', '95', '4')
+2026-05-16 15:25:28 - Transaction committed successfully
+2026-05-16 15:25:28 - Success: Order placed successfully! Order ID: 81 - Redirecting to: order_confirmation.php?order_id=81
+2026-05-16 15:44:27 - Starting order process
+2026-05-16 15:44:27 - Input data: User ID: 12, Payment: paypal, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-16 15:44:27 - Prepared order: Order #ORD-1778939067-12, Status: processing, Payment: paid, Total: 145
+2026-05-16 15:44:27 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1778939067-12', 'processing', 'paypal', 'paid', '145', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-16 15:44:27 - Order created with ID: 82
+2026-05-16 15:44:27 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('82', '110', 'medium', '95', '1')
+2026-05-16 15:44:27 - Transaction committed successfully
+2026-05-16 15:44:27 - Success: Order placed successfully! Order ID: 82 - Redirecting to: paypal_checkout.php?order_id=82
+2026-05-18 13:54:29 - Starting order process
+2026-05-18 13:54:29 - Input data: User ID: 12, Payment: paypal, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-18 13:54:29 - Prepared order: Order #ORD-1779105269-12, Status: processing, Payment: paid, Total: 145
+2026-05-18 13:54:29 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1779105269-12', 'processing', 'paypal', 'paid', '145', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-18 13:54:29 - Order created with ID: 83
+2026-05-18 13:54:29 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('83', '112', 'small', '95', '1')
+2026-05-18 13:54:29 - Transaction committed successfully
+2026-05-18 13:54:29 - Success: Order placed successfully! Order ID: 83 - Redirecting to: paypal_checkout.php?order_id=83
+2026-05-18 13:56:34 - Starting order process
+2026-05-18 13:56:34 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-18 13:56:34 - Prepared order: Order #ORD-1779105394-12, Status: pending, Payment: pending, Total: 209
+2026-05-18 13:56:34 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1779105394-12', 'pending', 'cash_on_delivery', 'pending', '209', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-18 13:56:34 - Order created with ID: 84
+2026-05-18 13:56:34 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('84', '108', 'medium', '159', '1')
+2026-05-18 13:56:34 - Transaction committed successfully
+2026-05-18 13:56:34 - Success: Order placed successfully! Order ID: 84 - Redirecting to: order_confirmation.php?order_id=84
+2026-05-18 14:01:24 - Starting order process
+2026-05-18 14:01:24 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-18 14:01:24 - Prepared order: Order #ORD-1779105684-12, Status: pending, Payment: pending, Total: 430
+2026-05-18 14:01:24 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1779105684-12', 'pending', 'cash_on_delivery', 'pending', '430', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-18 14:01:24 - Order created with ID: 85
+2026-05-18 14:01:24 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('85', '110', 'medium', '95', '4')
+2026-05-18 14:01:24 - Transaction committed successfully
+2026-05-18 14:01:24 - Success: Order placed successfully! Order ID: 85 - Redirecting to: order_confirmation.php?order_id=85
+2026-05-18 14:02:09 - Starting order process
+2026-05-18 14:02:09 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-18 14:02:09 - Prepared order: Order #ORD-1779105729-12, Status: pending, Payment: pending, Total: 368
+2026-05-18 14:02:09 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1779105729-12', 'pending', 'cash_on_delivery', 'pending', '368', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-18 14:02:09 - Order created with ID: 86
+2026-05-18 14:02:09 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('86', '108', 'medium', '159', '2')
+2026-05-18 14:02:09 - Transaction committed successfully
+2026-05-18 14:02:09 - Success: Order placed successfully! Order ID: 86 - Redirecting to: order_confirmation.php?order_id=86
+2026-05-18 14:03:42 - Starting order process
+2026-05-18 14:03:42 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-18 14:03:42 - Prepared order: Order #ORD-1779105822-12, Status: pending, Payment: pending, Total: 145
+2026-05-18 14:03:42 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1779105822-12', 'pending', 'cash_on_delivery', 'pending', '145', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-18 14:03:42 - Order created with ID: 87
+2026-05-18 14:03:42 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('87', '112', 'small', '95', '1')
+2026-05-18 14:03:42 - Transaction committed successfully
+2026-05-18 14:03:42 - Success: Order placed successfully! Order ID: 87 - Redirecting to: order_confirmation.php?order_id=87
+2026-05-18 14:04:27 - Starting order process
+2026-05-18 14:04:27 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-18 14:04:27 - Prepared order: Order #ORD-1779105867-12, Status: pending, Payment: pending, Total: 145
+2026-05-18 14:04:27 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1779105867-12', 'pending', 'cash_on_delivery', 'pending', '145', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-18 14:04:27 - Order created with ID: 88
+2026-05-18 14:04:27 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('88', '112', 'small', '95', '1')
+2026-05-18 14:04:27 - Transaction committed successfully
+2026-05-18 14:04:27 - Success: Order placed successfully! Order ID: 88 - Redirecting to: order_confirmation.php?order_id=88
+2026-05-18 14:16:14 - Starting order process
+2026-05-18 14:16:14 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-18 14:16:14 - Prepared order: Order #ORD-1779106574-12, Status: pending, Payment: pending, Total: 269.7
+2026-05-18 14:16:14 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1779106574-12', 'pending', 'cash_on_delivery', 'pending', '269.7', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-18 14:16:14 - Order created with ID: 89
+2026-05-18 14:16:14 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('89', '124', 'large', '219.7', '1')
+2026-05-18 14:16:14 - Transaction committed successfully
+2026-05-18 14:16:14 - Success: Order placed successfully! Order ID: 89 - Redirecting to: order_confirmation.php?order_id=89
+2026-05-18 14:21:15 - Starting order process
+2026-05-18 14:21:15 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-18 14:21:15 - Prepared order: Order #ORD-1779106875-12, Status: pending, Payment: pending, Total: 209.85
+2026-05-18 14:21:15 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1779106875-12', 'pending', 'cash_on_delivery', 'pending', '209.85', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-18 14:21:15 - Order created with ID: 90
+2026-05-18 14:21:15 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('90', '121', 'medium', '159.85', '1')
+2026-05-18 14:21:15 - Transaction committed successfully
+2026-05-18 14:21:15 - Success: Order placed successfully! Order ID: 90 - Redirecting to: order_confirmation.php?order_id=90
+2026-05-18 14:39:26 - Starting order process
+2026-05-18 14:39:26 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-18 14:39:26 - Prepared order: Order #ORD-1779107966-12, Status: pending, Payment: pending, Total: 129
+2026-05-18 14:39:26 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1779107966-12', 'pending', 'cash_on_delivery', 'pending', '129', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-18 14:39:26 - Order created with ID: 91
+2026-05-18 14:39:26 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('91', '111', 'small', '79', '1')
+2026-05-18 14:39:26 - Transaction committed successfully
+2026-05-18 14:39:26 - Success: Order placed successfully! Order ID: 91 - Redirecting to: order_confirmation.php?order_id=91
+2026-05-18 14:42:09 - Starting order process
+2026-05-18 14:42:09 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-18 14:42:09 - Prepared order: Order #ORD-1779108129-12, Status: pending, Payment: pending, Total: 159
+2026-05-18 14:42:09 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1779108129-12', 'pending', 'cash_on_delivery', 'pending', '159', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-18 14:42:09 - Order created with ID: 92
+2026-05-18 14:42:09 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('92', '117', 'small', '109', '1')
+2026-05-18 14:42:09 - Transaction committed successfully
+2026-05-18 14:42:09 - Success: Order placed successfully! Order ID: 92 - Redirecting to: order_confirmation.php?order_id=92
+2026-05-18 15:31:25 - Starting order process
+2026-05-18 15:31:25 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-18 15:31:25 - Prepared order: Order #ORD-1779111085-12, Status: pending, Payment: pending, Total: 145
+2026-05-18 15:31:25 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1779111085-12', 'pending', 'cash_on_delivery', 'pending', '145', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-18 15:31:25 - Order created with ID: 93
+2026-05-18 15:31:25 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('93', '110', 'medium', '95', '1')
+2026-05-18 15:31:25 - Transaction committed successfully
+2026-05-18 15:31:25 - Success: Order placed successfully! Order ID: 93 - Redirecting to: order_confirmation.php?order_id=93
+2026-05-18 15:33:28 - Starting order process
+2026-05-18 15:33:28 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-18 15:33:28 - Prepared order: Order #ORD-1779111208-12, Status: pending, Payment: pending, Total: 145
+2026-05-18 15:33:28 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1779111208-12', 'pending', 'cash_on_delivery', 'pending', '145', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-18 15:33:28 - Order created with ID: 94
+2026-05-18 15:33:28 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('94', '110', 'medium', '95', '1')
+2026-05-18 15:33:28 - Transaction committed successfully
+2026-05-18 15:33:28 - Success: Order placed successfully! Order ID: 94 - Redirecting to: order_confirmation.php?order_id=94
+2026-05-18 16:16:52 - Starting order process
+2026-05-18 16:16:52 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-18 16:16:52 - Prepared order: Order #ORD-1779113812-12, Status: pending, Payment: pending, Total: 145
+2026-05-18 16:16:52 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1779113812-12', 'pending', 'cash_on_delivery', 'pending', '145', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-18 16:16:52 - Order created with ID: 95
+2026-05-18 16:16:52 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('95', '110', 'medium', '95', '1')
+2026-05-18 16:16:52 - Transaction committed successfully
+2026-05-18 16:16:52 - Success: Order placed successfully! Order ID: 95 - Redirecting to: order_confirmation.php?order_id=95
+2026-05-18 19:37:33 - Starting order process
+2026-05-18 19:37:33 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-18 19:37:33 - Prepared order: Order #ORD-1779125853-12, Status: pending, Payment: pending, Total: 189
+2026-05-18 19:37:33 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1779125853-12', 'pending', 'cash_on_delivery', 'pending', '189', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-18 19:37:33 - Order created with ID: 96
+2026-05-18 19:37:33 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('96', '121', 'small', '139', '1')
+2026-05-18 19:37:33 - Transaction committed successfully
+2026-05-18 19:37:33 - Success: Order placed successfully! Order ID: 96 - Redirecting to: order_confirmation.php?order_id=96
+2026-05-18 20:28:34 - Starting order process
+2026-05-18 20:28:34 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-18 20:28:34 - Prepared order: Order #ORD-1779128914-12, Status: pending, Payment: pending, Total: 159
+2026-05-18 20:28:34 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1779128914-12', 'pending', 'cash_on_delivery', 'pending', '159', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-18 20:28:34 - Order created with ID: 97
+2026-05-18 20:28:34 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('97', '122', 'small', '109', '1')
+2026-05-18 20:28:34 - Transaction committed successfully
+2026-05-18 20:28:34 - Success: Order placed successfully! Order ID: 97 - Redirecting to: order_confirmation.php?order_id=97
+2026-05-18 23:38:03 - Starting order process
+2026-05-18 23:38:03 - Input data: User ID: 12, Payment: cash_on_delivery, Name: Gerald Eleserio, Email: gewald.eleserio.08@gmail.com
+2026-05-18 23:38:03 - Prepared order: Order #ORD-1779140283-12, Status: pending, Payment: pending, Total: 348
+2026-05-18 23:38:03 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('12', 'ORD-1779140283-12', 'pending', 'cash_on_delivery', 'pending', '348', 
+                        'Gerald Eleserio', 'gewald.eleserio.08@gmail.com', '09946820585', 'San Isidro Labrador 1 Dasmarinas Cavite', 'Dasmarinas', 'cavite', '4114', 'Canada', '', NOW())
+2026-05-18 23:38:03 - Order created with ID: 98
+2026-05-18 23:38:03 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('98', '120', 'small', '149', '2')
+2026-05-18 23:38:04 - Transaction committed successfully
+2026-05-18 23:38:04 - Success: Order placed successfully! Order ID: 98 - Redirecting to: order_confirmation.php?order_id=98
+2026-05-19 01:46:55 - Starting order process
+2026-05-19 01:46:55 - Input data: User ID: 14, Payment: paypal, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 01:46:55 - Prepared order: Order #ORD-1779148015-14, Status: pending, Payment: unpaid, Total: 169
+2026-05-19 01:46:55 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779148015-14', 'pending', 'paypal', 'unpaid', '169', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', 'Tissues please.', NOW())
+2026-05-19 01:46:55 - Order created with ID: 99
+2026-05-19 01:46:55 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('99', '113', 'small', '119', '1')
+2026-05-19 01:46:55 - Transaction committed successfully
+2026-05-19 01:46:55 - Success: Order placed successfully! Order ID: 99 - Redirecting to: order_confirmation.php?order_id=99
+2026-05-19 01:49:58 - Starting order process
+2026-05-19 01:49:58 - Input data: User ID: 14, Payment: cash_on_delivery, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 01:49:58 - Prepared order: Order #ORD-1779148198-14, Status: pending, Payment: pending, Total: 145
+2026-05-19 01:49:58 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779148198-14', 'pending', 'cash_on_delivery', 'pending', '145', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 01:49:58 - Order created with ID: 100
+2026-05-19 01:49:58 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('100', '110', 'medium', '95', '1')
+2026-05-19 01:49:58 - Transaction committed successfully
+2026-05-19 01:49:58 - Success: Order placed successfully! Order ID: 100 - Redirecting to: order_confirmation.php?order_id=100
+2026-05-19 02:43:28 - Starting order process
+2026-05-19 02:43:28 - Input data: User ID: 14, Payment: paypal, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 02:43:28 - Prepared order: Order #ORD-1779151408-14, Status: pending_payment, Payment: unpaid, Total: 145
+2026-05-19 02:43:28 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779151408-14', 'pending_payment', 'paypal', 'unpaid', '145', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 02:43:28 - Order created with ID: 101
+2026-05-19 02:43:28 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('101', '110', 'medium', '95', '1')
+2026-05-19 02:43:28 - Transaction committed successfully
+2026-05-19 02:43:28 - Success: Order created! Redirecting to PayPal for payment... - Redirecting to: paypal_checkout.php?order_id=101
+2026-05-19 02:51:26 - Starting order process
+2026-05-19 02:51:26 - Input data: User ID: 14, Payment: paypal, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 02:51:26 - Prepared order: Order #ORD-1779151886-14, Status: pending_payment, Payment: unpaid, Total: 145
+2026-05-19 02:51:26 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779151886-14', 'pending_payment', 'paypal', 'unpaid', '145', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 02:51:26 - Order created with ID: 102
+2026-05-19 02:51:26 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('102', '110', 'medium', '95', '1')
+2026-05-19 02:51:26 - Transaction committed successfully
+2026-05-19 02:51:26 - Success: Order created! Redirecting to PayPal for payment... - Redirecting to: paypal_checkout.php?order_id=102
+2026-05-19 03:24:53 - Starting order process
+2026-05-19 03:24:53 - Input data: User ID: 14, Payment: cash_on_delivery, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 03:24:53 - Prepared order: Order #ORD-1779153893-14, Status: pending, Payment: pending, Total: 145
+2026-05-19 03:24:53 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779153893-14', 'pending', 'cash_on_delivery', 'pending', '145', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 03:24:53 - Order created with ID: 103
+2026-05-19 03:24:53 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('103', '110', 'medium', '95', '1')
+2026-05-19 03:24:53 - Transaction committed successfully
+2026-05-19 03:24:53 - Success: Order placed successfully! Order ID: 103 - Redirecting to: order_confirmation.php?order_id=103
+2026-05-19 03:29:23 - Starting order process
+2026-05-19 03:29:23 - Input data: User ID: 14, Payment: paypal, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 03:29:23 - Prepared order: Order #ORD-1779154163-14, Status: pending_payment, Payment: unpaid, Total: 199
+2026-05-19 03:29:23 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779154163-14', 'pending_payment', 'paypal', 'unpaid', '199', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 03:29:23 - Order created with ID: 104
+2026-05-19 03:29:23 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('104', '127', 'small', '149', '1')
+2026-05-19 03:29:23 - Transaction committed successfully
+2026-05-19 03:29:23 - Success: Order created! Redirecting to payment page... - Redirecting to: demo_payment.php?order_id=104
+2026-05-19 03:32:30 - Starting order process
+2026-05-19 03:32:30 - Input data: User ID: 14, Payment: credit_card, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 03:32:30 - Prepared order: Order #ORD-1779154350-14, Status: pending_payment, Payment: unpaid, Total: 145
+2026-05-19 03:32:30 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779154350-14', 'pending_payment', 'credit_card', 'unpaid', '145', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 03:32:30 - Order created with ID: 105
+2026-05-19 03:32:30 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('105', '110', 'medium', '95', '1')
+2026-05-19 03:32:30 - Transaction committed successfully
+2026-05-19 03:32:30 - Success: Order created! Redirecting to payment page... - Redirecting to: demo_payment.php?order_id=105
+2026-05-19 03:41:28 - Starting order process
+2026-05-19 03:41:28 - Input data: User ID: 14, Payment: paypal, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 03:41:28 - Prepared order: Order #ORD-1779154888-14, Status: pending_payment, Payment: unpaid, Total: 145
+2026-05-19 03:41:28 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779154888-14', 'pending_payment', 'paypal', 'unpaid', '145', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 03:41:28 - Order created with ID: 106
+2026-05-19 03:41:28 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('106', '112', 'small', '95', '1')
+2026-05-19 03:41:28 - Transaction committed successfully
+2026-05-19 03:41:28 - Success: Order created! Redirecting to payment page... - Redirecting to: demo_payment.php?order_id=106
+2026-05-19 03:43:57 - Starting order process
+2026-05-19 03:43:57 - Input data: User ID: 14, Payment: cash_on_delivery, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 03:43:57 - Prepared order: Order #ORD-1779155037-14, Status: pending, Payment: pending, Total: 145
+2026-05-19 03:43:57 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779155037-14', 'pending', 'cash_on_delivery', 'pending', '145', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 03:43:57 - Order created with ID: 107
+2026-05-19 03:43:57 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('107', '110', 'medium', '95', '1')
+2026-05-19 03:43:57 - Transaction committed successfully
+2026-05-19 03:43:57 - Success: Order placed successfully! Order ID: 107 - Redirecting to: order_confirmation.php?order_id=107
+2026-05-19 03:53:08 - Starting order process
+2026-05-19 03:53:08 - Input data: User ID: 14, Payment: paypal, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 03:53:08 - Prepared order: Order #ORD-1779155588-14, Status: pending_payment, Payment: unpaid, Total: 145
+2026-05-19 03:53:08 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779155588-14', 'pending_payment', 'paypal', 'unpaid', '145', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 03:53:08 - Order created with ID: 108
+2026-05-19 03:53:08 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('108', '110', 'medium', '95', '1')
+2026-05-19 03:53:08 - Transaction committed successfully
+2026-05-19 03:53:08 - Success: Order created! Redirecting to payment page... - Redirecting to: demo_payment.php?order_id=108
+2026-05-19 04:10:06 - Starting order process
+2026-05-19 04:10:06 - Input data: User ID: 14, Payment: paypal, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 04:10:06 - Prepared order: Order #ORD-1779156606-14, Status: pending_payment, Payment: unpaid, Total: 145
+2026-05-19 04:10:06 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779156606-14', 'pending_payment', 'paypal', 'unpaid', '145', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 04:10:06 - Order created with ID: 109
+2026-05-19 04:10:06 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('109', '110', 'medium', '95', '1')
+2026-05-19 04:10:06 - Transaction committed successfully
+2026-05-19 04:10:06 - Success: Order created! Redirecting to payment page... - Redirecting to: demo_payment.php?order_id=109
+2026-05-19 04:18:17 - Starting order process
+2026-05-19 04:18:17 - Input data: User ID: 14, Payment: paypal, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 04:18:17 - Prepared order: Order #ORD-1779157097-14, Status: pending_payment, Payment: unpaid, Total: 240
+2026-05-19 04:18:17 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779157097-14', 'pending_payment', 'paypal', 'unpaid', '240', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 04:18:17 - Order created with ID: 110
+2026-05-19 04:18:17 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('110', '110', 'medium', '95', '2')
+2026-05-19 04:18:17 - Transaction committed successfully
+2026-05-19 04:18:17 - Success: Order created! Redirecting to payment page... - Redirecting to: demo_payment.php?order_id=110
+2026-05-19 04:35:28 - Starting order process
+2026-05-19 04:35:28 - Input data: User ID: 14, Payment: credit_card, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 04:35:28 - Prepared order: Order #ORD-1779158128-14, Status: pending_payment, Payment: unpaid, Total: 145
+2026-05-19 04:35:28 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779158128-14', 'pending_payment', 'credit_card', 'unpaid', '145', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 04:35:28 - Order created with ID: 111
+2026-05-19 04:35:28 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('111', '110', 'medium', '95', '1')
+2026-05-19 04:35:28 - Transaction committed successfully
+2026-05-19 04:35:28 - Success: Order created! Redirecting to payment page... - Redirecting to: demo_payment.php?order_id=111
+2026-05-19 04:45:57 - Starting order process
+2026-05-19 04:45:57 - Input data: User ID: 14, Payment: gcash, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 04:45:57 - Prepared order: Order #ORD-1779158757-14, Status: pending_payment, Payment: unpaid, Total: 145
+2026-05-19 04:45:57 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779158757-14', 'pending_payment', 'gcash', 'unpaid', '145', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 04:45:57 - Order created with ID: 112
+2026-05-19 04:45:57 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('112', '110', 'medium', '95', '1')
+2026-05-19 04:45:57 - Transaction committed successfully
+2026-05-19 04:45:57 - Success: Order created! Redirecting to payment page... - Redirecting to: demo_payment.php?order_id=112
+2026-05-19 05:00:29 - Starting order process
+2026-05-19 05:00:29 - Input data: User ID: 14, Payment: gcash, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 05:00:29 - Prepared order: Order #ORD-1779159629-14, Status: pending_payment, Payment: unpaid, Total: 159
+2026-05-19 05:00:29 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779159629-14', 'pending_payment', 'gcash', 'unpaid', '159', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 05:00:29 - Order created with ID: 113
+2026-05-19 05:00:29 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('113', '122', 'small', '109', '1')
+2026-05-19 05:00:29 - Transaction committed successfully
+2026-05-19 05:00:29 - Success: Order created! Redirecting to payment page... - Redirecting to: demo_payment.php?order_id=113
+2026-05-19 05:11:42 - Starting order process
+2026-05-19 05:11:42 - Input data: User ID: 14, Payment: cash_on_delivery, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 05:11:42 - Prepared order: Order #ORD-1779160302-14, Status: pending, Payment: pending, Total: 145
+2026-05-19 05:11:42 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779160302-14', 'pending', 'cash_on_delivery', 'pending', '145', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 05:11:42 - Order created with ID: 114
+2026-05-19 05:11:42 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('114', '110', 'medium', '95', '1')
+2026-05-19 05:11:42 - Transaction committed successfully
+2026-05-19 05:11:42 - Success: Order placed successfully! Order ID: 114 - Redirecting to: order_confirmation.php?order_id=114
+2026-05-19 05:12:59 - Starting order process
+2026-05-19 05:12:59 - Input data: User ID: 14, Payment: cash_on_delivery, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 05:12:59 - Prepared order: Order #ORD-1779160379-14, Status: pending, Payment: pending, Total: 145
+2026-05-19 05:12:59 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779160379-14', 'pending', 'cash_on_delivery', 'pending', '145', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 05:12:59 - Order created with ID: 115
+2026-05-19 05:12:59 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('115', '110', 'medium', '95', '1')
+2026-05-19 05:12:59 - Transaction committed successfully
+2026-05-19 05:12:59 - Success: Order placed successfully! Order ID: 115 - Redirecting to: order_confirmation.php?order_id=115
+2026-05-19 05:20:22 - Starting order process
+2026-05-19 05:20:22 - Input data: User ID: 14, Payment: cash_on_delivery, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 05:20:22 - Prepared order: Order #ORD-1779160822-14, Status: pending, Payment: pending, Total: 129
+2026-05-19 05:20:22 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779160822-14', 'pending', 'cash_on_delivery', 'pending', '129', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 05:20:22 - Order created with ID: 116
+2026-05-19 05:20:22 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('116', '111', 'small', '79', '1')
+2026-05-19 05:20:22 - Transaction committed successfully
+2026-05-19 05:20:22 - Success: Order placed successfully! Order ID: 116 - Redirecting to: order_confirmation.php?order_id=116
+2026-05-19 05:21:04 - Starting order process
+2026-05-19 05:21:04 - Input data: User ID: 14, Payment: cash_on_delivery, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 05:21:04 - Prepared order: Order #ORD-1779160864-14, Status: pending, Payment: pending, Total: 145
+2026-05-19 05:21:04 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779160864-14', 'pending', 'cash_on_delivery', 'pending', '145', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 05:21:04 - Order created with ID: 117
+2026-05-19 05:21:04 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('117', '112', 'small', '95', '1')
+2026-05-19 05:21:04 - Transaction committed successfully
+2026-05-19 05:21:04 - Success: Order placed successfully! Order ID: 117 - Redirecting to: order_confirmation.php?order_id=117
+2026-05-19 05:21:25 - Starting order process
+2026-05-19 05:21:25 - Input data: User ID: 14, Payment: gcash, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 05:21:25 - Prepared order: Order #ORD-1779160885-14, Status: pending_payment, Payment: unpaid, Total: 189
+2026-05-19 05:21:25 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779160885-14', 'pending_payment', 'gcash', 'unpaid', '189', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 05:21:25 - Order created with ID: 118
+2026-05-19 05:21:25 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('118', '123', 'small', '139', '1')
+2026-05-19 05:21:25 - Transaction committed successfully
+2026-05-19 05:21:25 - Redirecting to GCash payment page
+2026-05-19 05:22:51 - Starting order process
+2026-05-19 05:22:51 - Input data: User ID: 14, Payment: gcash, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 05:22:51 - Prepared order: Order #ORD-1779160971-14, Status: pending_payment, Payment: unpaid, Total: 179
+2026-05-19 05:22:51 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779160971-14', 'pending_payment', 'gcash', 'unpaid', '179', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 05:22:51 - Order created with ID: 119
+2026-05-19 05:22:51 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('119', '126', 'small', '129', '1')
+2026-05-19 05:22:51 - Transaction committed successfully
+2026-05-19 05:22:51 - Redirecting to GCash payment page
+2026-05-19 05:34:21 - Starting order process
+2026-05-19 05:34:21 - Input data: User ID: 14, Payment: cash_on_delivery, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 05:34:21 - Prepared order: Order #ORD-1779161661-14, Status: pending, Payment: pending, Total: 129
+2026-05-19 05:34:21 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779161661-14', 'pending', 'cash_on_delivery', 'pending', '129', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 05:34:21 - Order created with ID: 120
+2026-05-19 05:34:21 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('120', '111', 'small', '79', '1')
+2026-05-19 05:34:21 - Transaction committed successfully
+2026-05-19 05:34:21 - Success: Order placed successfully! Order ID: 120 - Redirecting to: order_confirmation.php?order_id=120
+2026-05-19 05:35:19 - Starting order process
+2026-05-19 05:35:19 - Input data: User ID: 14, Payment: gcash, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 05:35:19 - Prepared order: Order #ORD-1779161719-14, Status: pending_payment, Payment: unpaid, Total: 145
+2026-05-19 05:35:19 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779161719-14', 'pending_payment', 'gcash', 'unpaid', '145', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 05:35:19 - Order created with ID: 121
+2026-05-19 05:35:19 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('121', '112', 'small', '95', '1')
+2026-05-19 05:35:19 - Transaction committed successfully
+2026-05-19 05:35:19 - Redirecting to GCash payment page
+2026-05-19 05:42:08 - Starting order process
+2026-05-19 05:42:08 - Input data: User ID: 14, Payment: gcash, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 05:42:08 - Prepared order: Order #ORD-1779162128-14, Status: pending_payment, Payment: unpaid, Total: 199
+2026-05-19 05:42:08 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779162128-14', 'pending_payment', 'gcash', 'unpaid', '199', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 05:42:08 - Order created with ID: 122
+2026-05-19 05:42:08 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('122', '115', 'small', '149', '1')
+2026-05-19 05:42:08 - Transaction committed successfully
+2026-05-19 05:42:08 - Redirecting to GCash payment page
+2026-05-19 05:54:04 - Starting order process
+2026-05-19 05:54:04 - Input data: User ID: 14, Payment: cash_on_delivery, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 05:54:04 - Prepared order: Order #ORD-1779162844-14, Status: pending, Payment: pending, Total: 145
+2026-05-19 05:54:04 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779162844-14', 'pending', 'cash_on_delivery', 'pending', '145', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 05:54:04 - Order created with ID: 123
+2026-05-19 05:54:04 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('123', '112', 'small', '95', '1')
+2026-05-19 05:54:04 - Transaction committed successfully
+2026-05-19 05:54:04 - Redirecting to order confirmation
+2026-05-19 05:55:09 - Starting order process
+2026-05-19 05:55:09 - Input data: User ID: 14, Payment: gcash, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 05:55:09 - Prepared order: Order #ORD-1779162909-14, Status: pending_payment, Payment: unpaid, Total: 145
+2026-05-19 05:55:09 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779162909-14', 'pending_payment', 'gcash', 'unpaid', '145', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 05:55:09 - Order created with ID: 124
+2026-05-19 05:55:09 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('124', '110', 'medium', '95', '1')
+2026-05-19 05:55:09 - Transaction committed successfully
+2026-05-19 05:55:09 - Redirecting to GCash payment page
+2026-05-19 06:00:27 - Starting order process
+2026-05-19 06:00:27 - Input data: User ID: 14, Payment: gcash, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 06:00:27 - Prepared order: Order #ORD-1779163227-14, Status: pending_payment, Payment: unpaid, Total: 145
+2026-05-19 06:00:27 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779163227-14', 'pending_payment', 'gcash', 'unpaid', '145', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 06:00:27 - Order created with ID: 125
+2026-05-19 06:00:27 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('125', '110', 'medium', '95', '1')
+2026-05-19 06:00:27 - Transaction committed successfully
+2026-05-19 06:00:27 - Redirecting to GCash payment page
+2026-05-19 06:06:52 - Starting order process
+2026-05-19 06:06:52 - Input data: User ID: 14, Payment: gcash, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 06:06:52 - Prepared order: Order #ORD-1779163612-14, Status: pending_payment, Payment: unpaid, Total: 159
+2026-05-19 06:06:52 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779163612-14', 'pending_payment', 'gcash', 'unpaid', '159', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 06:06:52 - Order created with ID: 126
+2026-05-19 06:06:52 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('126', '117', 'small', '109', '1')
+2026-05-19 06:06:52 - Transaction committed successfully
+2026-05-19 06:06:52 - Redirecting to GCash payment page
+2026-05-19 06:11:47 - Starting order process
+2026-05-19 06:11:47 - Input data: User ID: 14, Payment: gcash, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 06:11:47 - Prepared order: Order #ORD-1779163907-14, Status: pending_payment, Payment: unpaid, Total: 179
+2026-05-19 06:11:47 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779163907-14', 'pending_payment', 'gcash', 'unpaid', '179', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 06:11:47 - Order created with ID: 127
+2026-05-19 06:11:47 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('127', '114', 'small', '129', '1')
+2026-05-19 06:11:47 - Transaction committed successfully
+2026-05-19 06:11:47 - Redirecting to GCash payment page
+2026-05-19 06:14:21 - Starting order process
+2026-05-19 06:14:21 - Input data: User ID: 14, Payment: cash_on_delivery, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 06:14:21 - Prepared order: Order #ORD-1779164061-14, Status: pending, Payment: pending, Total: 149
+2026-05-19 06:14:21 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, shipping_country, notes, created_at) 
+                        VALUES ('14', 'ORD-1779164061-14', 'pending', 'cash_on_delivery', 'pending', '149', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', 'Philippines', '', NOW())
+2026-05-19 06:14:21 - Order created with ID: 128
+2026-05-19 06:14:21 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('128', '106', 'medium', '99', '1')
+2026-05-19 06:14:21 - Transaction committed successfully
+2026-05-19 06:14:21 - Redirecting to order confirmation
+2026-05-19 06:15:13 - Starting GCash order process
+2026-05-19 06:15:13 - Creating GCash order: ORD-1779164113-14
+2026-05-19 06:15:13 - GCash order created with ID: 129
+2026-05-19 06:15:13 - GCash order committed, redirecting to payment
+2026-05-19 06:25:39 - ===== GCASH BUTTON CLICKED =====
+2026-05-19 06:25:39 - Starting GCash order process
+2026-05-19 06:25:39 - User ID: 14
+2026-05-19 06:25:39 - Customer: Mark Garcia, Email: mark@gmail.com
+2026-05-19 06:25:39 - Creating GCash order: ORD-1779164739-14, Total: 145
+2026-05-19 06:25:39 - Executing order insert query
+2026-05-19 06:25:39 - GCash order created with ID: 130
+2026-05-19 06:25:39 - Inserting item: Menu ID 110, Qty 1
+2026-05-19 06:25:39 - All items inserted successfully
+2026-05-19 06:25:39 - Cart cleared
+2026-05-19 06:25:39 - Transaction committed successfully
+2026-05-19 06:25:39 - Preparing redirect to: gcash_payment.php?order_id=130
+2026-05-19 06:25:39 - Headers not sent yet, using header() redirect
+2026-05-19 06:31:33 - ===== GCASH BUTTON CLICKED =====
+2026-05-19 06:31:33 - Starting GCash order process
+2026-05-19 06:31:33 - User ID: 14
+2026-05-19 06:31:33 - Customer: Mark Garcia, Email: mark@gmail.com
+2026-05-19 06:31:33 - Creating GCash order: ORD-1779165093-14, Total: 199
+2026-05-19 06:31:33 - Executing order insert query
+2026-05-19 06:31:33 - GCash order created with ID: 131
+2026-05-19 06:31:33 - Inserting item: Menu ID 115, Qty 1
+2026-05-19 06:31:33 - All items inserted successfully
+2026-05-19 06:31:33 - Cart cleared
+2026-05-19 06:31:33 - Transaction committed successfully
+2026-05-19 06:31:33 - Preparing redirect to: gcash_payment.php?order_id=131
+2026-05-19 06:31:33 - Headers not sent yet, using header() redirect
+2026-05-19 06:34:47 - ===== GCASH BUTTON CLICKED =====
+2026-05-19 06:34:47 - Starting GCash order process
+2026-05-19 06:34:47 - User ID: 14
+2026-05-19 06:34:47 - Customer: Mark Garcia, Email: mark@gmail.com
+2026-05-19 06:34:47 - Creating GCash order: ORD-1779165287-14, Total: 145
+2026-05-19 06:34:47 - Executing order insert query
+2026-05-19 06:34:47 - GCash order created with ID: 132
+2026-05-19 06:34:47 - Inserting item: Menu ID 110, Qty 1
+2026-05-19 06:34:47 - All items inserted successfully
+2026-05-19 06:34:47 - Cart cleared
+2026-05-19 06:34:47 - Transaction committed successfully
+2026-05-19 06:34:47 - Preparing redirect to: gcash_payment.php?order_id=132
+2026-05-19 06:34:47 - Headers not sent yet, using header() redirect
+2026-05-19 06:35:09 - Starting order process
+2026-05-19 06:35:09 - Input data: User ID: 14, Payment: cash_on_delivery, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 06:35:09 - Prepared order: Order #ORD-1779165309-14, Status: pending, Payment: pending, Total: 145
+2026-05-19 06:35:09 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, notes, created_at) 
+                        VALUES ('14', 'ORD-1779165309-14', 'pending', 'cash_on_delivery', 'pending', '145', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', '', NOW())
+2026-05-19 06:35:09 - Order created with ID: 133
+2026-05-19 06:35:09 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('133', '110', 'medium', '95', '1')
+2026-05-19 06:35:09 - Transaction committed successfully
+2026-05-19 06:35:09 - Redirecting to order confirmation
+2026-05-19 06:41:51 - ===== GCASH BUTTON CLICKED =====
+2026-05-19 06:41:51 - Starting GCash order process
+2026-05-19 06:41:51 - User ID: 14
+2026-05-19 06:41:51 - Customer: Mark Garcia, Email: mark@gmail.com
+2026-05-19 06:41:51 - Creating GCash order: ORD-1779165711-14, Total: 209
+2026-05-19 06:41:51 - Executing order insert query
+2026-05-19 06:41:51 - GCash order created with ID: 134
+2026-05-19 06:41:51 - Inserting item: Menu ID 108, Qty 1
+2026-05-19 06:41:51 - All items inserted successfully
+2026-05-19 06:41:51 - Cart cleared
+2026-05-19 06:41:51 - Transaction committed successfully
+2026-05-19 06:41:51 - Preparing redirect to: gcash_payment.php?order_id=134
+2026-05-19 06:41:51 - Headers not sent yet, using header() redirect
+2026-05-19 06:43:01 - ===== GCASH BUTTON CLICKED =====
+2026-05-19 06:43:01 - Starting GCash order process
+2026-05-19 06:43:01 - User ID: 14
+2026-05-19 06:43:01 - Customer: Mark Garcia, Email: mark@gmail.com
+2026-05-19 06:43:01 - Creating GCash order: ORD-1779165781-14, Total: 169
+2026-05-19 06:43:01 - Executing order insert query
+2026-05-19 06:43:01 - GCash order created with ID: 135
+2026-05-19 06:43:01 - Inserting item: Menu ID 113, Qty 1
+2026-05-19 06:43:01 - All items inserted successfully
+2026-05-19 06:43:01 - Cart cleared
+2026-05-19 06:43:01 - Transaction committed successfully
+2026-05-19 06:43:01 - Preparing redirect to: gcash_payment.php?order_id=135
+2026-05-19 06:43:01 - Headers not sent yet, using header() redirect
+2026-05-19 06:51:04 - ===== GCASH BUTTON CLICKED =====
+2026-05-19 06:51:04 - Starting GCash order process
+2026-05-19 06:51:04 - User ID: 14
+2026-05-19 06:51:04 - Customer: Mark Garcia, Email: mark@gmail.com
+2026-05-19 06:51:04 - Creating GCash order: ORD-1779166264-14, Total: 145
+2026-05-19 06:51:04 - Executing order insert query
+2026-05-19 06:51:04 - GCash order created with ID: 136
+2026-05-19 06:51:04 - Inserting item: Menu ID 110, Qty 1
+2026-05-19 06:51:04 - All items inserted successfully
+2026-05-19 06:51:04 - Cart cleared
+2026-05-19 06:51:04 - Transaction committed successfully
+2026-05-19 06:51:04 - Preparing redirect to: gcash_payment.php?order_id=136
+2026-05-19 06:51:04 - Headers not sent yet, using header() redirect
+2026-05-19 06:56:47 - ===== GCASH BUTTON CLICKED =====
+2026-05-19 06:56:47 - Starting GCash order process
+2026-05-19 06:56:47 - User ID: 14
+2026-05-19 06:56:47 - Customer: Mark Garcia, Email: mark@gmail.com
+2026-05-19 06:56:47 - Creating GCash order: ORD-1779166607-14, Total: 189
+2026-05-19 06:56:47 - Executing order insert query
+2026-05-19 06:56:47 - GCash order created with ID: 137
+2026-05-19 06:56:47 - Inserting item: Menu ID 121, Qty 1
+2026-05-19 06:56:47 - All items inserted successfully
+2026-05-19 06:56:47 - Cart cleared
+2026-05-19 06:56:47 - Transaction committed successfully
+2026-05-19 06:56:47 - Preparing redirect to: gcash_payment.php?order_id=137
+2026-05-19 06:56:47 - Headers not sent yet, using header() redirect
+2026-05-19 06:57:53 - ===== GCASH BUTTON CLICKED =====
+2026-05-19 06:57:53 - Starting GCash order process
+2026-05-19 06:57:53 - User ID: 14
+2026-05-19 06:57:53 - Customer: Mark Garcia, Email: mark@gmail.com
+2026-05-19 06:57:53 - Creating GCash order: ORD-1779166673-14, Total: 169
+2026-05-19 06:57:53 - Executing order insert query
+2026-05-19 06:57:53 - GCash order created with ID: 138
+2026-05-19 06:57:53 - Inserting item: Menu ID 113, Qty 1
+2026-05-19 06:57:53 - All items inserted successfully
+2026-05-19 06:57:53 - Cart cleared
+2026-05-19 06:57:53 - Transaction committed successfully
+2026-05-19 06:57:53 - Preparing redirect to: gcash_payment.php?order_id=138
+2026-05-19 06:57:53 - Headers not sent yet, using header() redirect
+2026-05-19 06:59:51 - ===== GCASH BUTTON CLICKED =====
+2026-05-19 06:59:51 - Starting GCash order process
+2026-05-19 06:59:51 - User ID: 14
+2026-05-19 06:59:51 - Customer: Mark Garcia, Email: mark@gmail.com
+2026-05-19 06:59:51 - Creating GCash order: ORD-1779166791-14, Total: 145
+2026-05-19 06:59:51 - Executing order insert query
+2026-05-19 06:59:51 - GCash order created with ID: 139
+2026-05-19 06:59:51 - Inserting item: Menu ID 110, Qty 1
+2026-05-19 06:59:51 - All items inserted successfully
+2026-05-19 06:59:51 - Cart cleared
+2026-05-19 06:59:51 - Transaction committed successfully
+2026-05-19 06:59:51 - Preparing redirect to: gcash_payment.php?order_id=139
+2026-05-19 06:59:51 - Headers not sent yet, using header() redirect
+2026-05-19 07:06:04 - ===== GCASH BUTTON CLICKED =====
+2026-05-19 07:06:04 - Starting GCash order process
+2026-05-19 07:06:04 - User ID: 14
+2026-05-19 07:06:04 - Customer: Mark Garcia, Email: mark@gmail.com
+2026-05-19 07:06:04 - Creating GCash order: ORD-1779167164-14, Total: 145
+2026-05-19 07:06:04 - Executing order insert query
+2026-05-19 07:06:04 - GCash order created with ID: 140
+2026-05-19 07:06:04 - Inserting item: Menu ID 110, Qty 1
+2026-05-19 07:06:04 - All items inserted successfully
+2026-05-19 07:06:04 - Cart cleared
+2026-05-19 07:06:04 - Transaction committed successfully
+2026-05-19 07:06:04 - Preparing redirect to: gcash_payment.php?order_id=140
+2026-05-19 07:06:04 - Headers not sent yet, using header() redirect
+2026-05-19 07:06:49 - ===== GCASH BUTTON CLICKED =====
+2026-05-19 07:06:49 - Starting GCash order process
+2026-05-19 07:06:49 - User ID: 14
+2026-05-19 07:06:49 - Customer: Mark Garcia, Email: mark@gmail.com
+2026-05-19 07:06:49 - Creating GCash order: ORD-1779167209-14, Total: 169
+2026-05-19 07:06:49 - Executing order insert query
+2026-05-19 07:06:50 - GCash order created with ID: 141
+2026-05-19 07:06:50 - Inserting item: Menu ID 113, Qty 1
+2026-05-19 07:06:50 - All items inserted successfully
+2026-05-19 07:06:50 - Cart cleared
+2026-05-19 07:06:50 - Transaction committed successfully
+2026-05-19 07:06:50 - Preparing redirect to: gcash_payment.php?order_id=141
+2026-05-19 07:06:50 - Headers not sent yet, using header() redirect
+2026-05-19 07:15:59 - ===== GCASH BUTTON CLICKED =====
+2026-05-19 07:15:59 - Starting GCash order process
+2026-05-19 07:15:59 - User ID: 14
+2026-05-19 07:15:59 - Customer: Mark Garcia, Email: mark@gmail.com
+2026-05-19 07:15:59 - Creating GCash order: ORD-1779167759-14, Total: 145
+2026-05-19 07:15:59 - Executing order insert query
+2026-05-19 07:15:59 - GCash order created with ID: 143
+2026-05-19 07:15:59 - Inserting item: Menu ID 110, Qty 1
+2026-05-19 07:15:59 - All items inserted successfully
+2026-05-19 07:15:59 - Cart cleared
+2026-05-19 07:15:59 - Transaction committed successfully
+2026-05-19 07:15:59 - Preparing redirect to: gcash_payment.php?order_id=143
+2026-05-19 07:15:59 - Headers not sent yet, using header() redirect
+2026-05-19 07:17:48 - Starting order process
+2026-05-19 07:17:48 - Input data: User ID: 14, Payment: cash_on_delivery, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 07:17:48 - Prepared order: Order #ORD-1779167868-14, Status: pending, Payment: pending, Total: 304
+2026-05-19 07:17:48 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, notes, created_at) 
+                        VALUES ('14', 'ORD-1779167868-14', 'pending', 'cash_on_delivery', 'pending', '304', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', '', NOW())
+2026-05-19 07:17:48 - Order created with ID: 144
+2026-05-19 07:17:48 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('144', '108', 'medium', '159', '1')
+2026-05-19 07:17:48 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('144', '110', 'medium', '95', '1')
+2026-05-19 07:17:49 - Transaction committed successfully
+2026-05-19 07:17:49 - Redirecting to order confirmation
+2026-05-19 07:22:27 - Starting order process
+2026-05-19 07:22:27 - Input data: User ID: 14, Payment: cash_on_delivery, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 07:22:27 - Prepared order: Order #ORD-1779168147-14, Status: pending, Payment: pending, Total: 159
+2026-05-19 07:22:27 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, notes, created_at) 
+                        VALUES ('14', 'ORD-1779168147-14', 'pending', 'cash_on_delivery', 'pending', '159', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', '', NOW())
+2026-05-19 07:22:28 - Order created with ID: 145
+2026-05-19 07:22:28 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('145', '107', 'medium', '109', '1')
+2026-05-19 07:22:28 - Transaction committed successfully
+2026-05-19 07:22:28 - Redirecting to order confirmation
+2026-05-19 07:23:38 - ===== GCASH BUTTON CLICKED =====
+2026-05-19 07:23:38 - Starting GCash order process
+2026-05-19 07:23:38 - User ID: 14
+2026-05-19 07:23:38 - Customer: Mark Garcia, Email: mark@gmail.com
+2026-05-19 07:23:38 - Creating GCash order: ORD-1779168218-14, Total: 145
+2026-05-19 07:23:38 - Executing order insert query
+2026-05-19 07:23:38 - GCash order created with ID: 146
+2026-05-19 07:23:38 - Inserting item: Menu ID 110, Qty 1
+2026-05-19 07:23:38 - All items inserted successfully
+2026-05-19 07:23:38 - Cart cleared
+2026-05-19 07:23:38 - Transaction committed successfully
+2026-05-19 07:23:38 - Preparing redirect to: gcash_payment.php?order_id=146
+2026-05-19 07:23:38 - Headers not sent yet, using header() redirect
+2026-05-19 07:26:57 - ===== GCASH BUTTON CLICKED =====
+2026-05-19 07:26:57 - Starting GCash order process
+2026-05-19 07:26:57 - User ID: 14
+2026-05-19 07:26:57 - Customer: Mark Garcia, Email: mark@gmail.com
+2026-05-19 07:26:57 - Creating GCash order: ORD-1779168417-14, Total: 145
+2026-05-19 07:26:57 - Executing order insert query
+2026-05-19 07:26:57 - GCash order created with ID: 147
+2026-05-19 07:26:57 - Inserting item: Menu ID 110, Qty 1
+2026-05-19 07:26:57 - All items inserted successfully
+2026-05-19 07:26:57 - Cart cleared
+2026-05-19 07:26:57 - Transaction committed successfully
+2026-05-19 07:26:57 - Preparing redirect to: gcash_payment.php?order_id=147
+2026-05-19 07:26:57 - Headers not sent yet, using header() redirect
+2026-05-19 08:06:35 - Starting order process
+2026-05-19 08:06:35 - Input data: User ID: 14, Payment: cash_on_delivery, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 08:06:35 - Prepared order: Order #ORD-1779170795-14, Status: pending, Payment: pending, Total: 240
+2026-05-19 08:06:35 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, notes, created_at) 
+                        VALUES ('14', 'ORD-1779170795-14', 'pending', 'cash_on_delivery', 'pending', '240', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', '', NOW())
+2026-05-19 08:06:35 - Order created with ID: 148
+2026-05-19 08:06:35 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('148', '110', 'medium', '95', '1')
+2026-05-19 08:06:35 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('148', '112', 'small', '95', '1')
+2026-05-19 08:06:35 - Transaction committed successfully
+2026-05-19 08:06:35 - Redirecting to order confirmation
+2026-05-19 08:10:29 - Starting order process
+2026-05-19 08:10:29 - Input data: User ID: 14, Payment: cash_on_delivery, Name: Mark Garcia, Email: mark@gmail.com
+2026-05-19 08:10:29 - Prepared order: Order #ORD-1779171029-14, Status: pending, Payment: pending, Total: 209
+2026-05-19 08:10:29 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, notes, created_at) 
+                        VALUES ('14', 'ORD-1779171029-14', 'pending', 'cash_on_delivery', 'pending', '209', 
+                        'Mark Garcia', 'mark@gmail.com', '09568860401', 'Cavite', 'Dasmarinas', 'cavite', '4114', '', NOW())
+2026-05-19 08:10:29 - Order created with ID: 149
+2026-05-19 08:10:29 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('149', '108', 'medium', '159', '1')
+2026-05-19 08:10:29 - Transaction committed successfully
+2026-05-19 08:10:29 - Redirecting to order confirmation
+2026-05-19 08:39:47 - Starting order process
+2026-05-19 08:39:47 - Input data: User ID: 15, Payment: cash_on_delivery, Name: Alex Alconcel, Email: emart@gmail.com
+2026-05-19 08:39:47 - Prepared order: Order #ORD-1779172787-15, Status: pending, Payment: pending, Total: 667.5
+2026-05-19 08:39:47 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, notes, created_at) 
+                        VALUES ('15', 'ORD-1779172787-15', 'pending', 'cash_on_delivery', 'pending', '667.5', 
+                        'Alex Alconcel', 'emart@gmail.com', '09946820585', 'Cavite', 'Dasmarinas', 'cavite', '4114', '', NOW())
+2026-05-19 08:39:47 - Order created with ID: 150
+2026-05-19 08:39:47 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('150', '112', 'large', '123.5', '5')
+2026-05-19 08:39:47 - Transaction committed successfully
+2026-05-19 08:39:47 - Redirecting to order confirmation
+2026-05-19 09:40:58 - Starting order process
+2026-05-19 09:40:58 - Input data: User ID: 16, Payment: cash_on_delivery, Name: Gio Babia, Email: gio@gmail.com
+2026-05-19 09:40:58 - Prepared order: Order #ORD-1779176458-16, Status: pending, Payment: pending, Total: 173.5
+2026-05-19 09:40:58 - Order query: INSERT INTO orders (user_id, order_number, order_status, payment_method, payment_status, total_amount, 
+                        shipping_name, shipping_email, shipping_phone, shipping_address, shipping_city, 
+                        shipping_state, shipping_zip_code, notes, created_at) 
+                        VALUES ('16', 'ORD-1779176458-16', 'pending', 'cash_on_delivery', 'pending', '173.5', 
+                        'Gio Babia', 'gio@gmail.com', '09946820585', 'blk 51 lot 5', 'Dasmarinas', 'cavite', '4114', '', NOW())
+2026-05-19 09:40:58 - Order created with ID: 151
+2026-05-19 09:40:58 - Item query: INSERT INTO order_items (order_id, menu_id, serving_size, price, quantity) 
+                        VALUES ('151', '112', 'large', '123.5', '1')
+2026-05-19 09:40:58 - Transaction committed successfully
+2026-05-19 09:40:58 - Redirecting to order confirmation

@@ -1,0 +1,84 @@
+/* Global Button Styles - Consistent across all user pages */
+
+:root {
+    --coffee-brown: #C68642;
+    --coffee-brown-dark: #a86f35;
+    --button-gold: #f4b942;
+    --button-gold-dark: #e0a800;
+    --coffee-shadow: rgba(198, 134, 66, 0.35);
+    --coffee-shadow-hover: rgba(168, 111, 53, 0.45);
+}
+
+/* ================= PRIMARY BUTTONS ================= */
+.theme-btn.btn-style-one,
+.theme-btn.btn-style-one1,
+.theme-btn.btn-style-two,
+button[name="change_password"].theme-btn,
+button[name="update_profile"].theme-btn,
+button[name="place_order"].theme-btn,
+button[name="addToCartBtn"].theme-btn,
+button[type="submit"].theme-btn,
+a.theme-btn {
+    background-color: var(--button-gold) !important;
+    color: #fff !important;
+    border: 2px solid var(--button-gold) !important;
+    border-radius: 5px;
+    font-weight: 600;
+    padding: 12px 30px;
+    transition: all 0.4s ease, transform 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 6px 14px rgba(244, 185, 66, 0.35);
+    cursor: pointer;
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* Small button variant */
+.theme-btn.btn-style-one1.btn-sm,
+.theme-btn.btn-sm {
+    padding: 8px 20px;
+    font-size: 13px;
+}
+
+/* ================= HOVER STATE (Darker gold) ================= */
+.theme-btn.btn-style-one:hover,
+.theme-btn.btn-style-one1:hover,
+.theme-btn.btn-style-two:hover,
+button[name="change_password"].theme-btn:hover,
+button[name="update_profile"].theme-btn:hover,
+button[name="place_order"].theme-btn:hover,
+button[name="addToCartBtn"].theme-btn:hover,
+button[type="submit"].theme-btn:hover,
+a.theme-btn:hover,
+a.theme-btn.btn-style-one1:hover,
+a.theme-btn.btn-style-one1.btn-sm:hover {
+    background-color: var(--button-gold-dark) !important;
+    color: #fff !important;
+    border-color: var(--button-gold-dark) !important;
+    box-shadow: 0 10px 22px rgba(224, 168, 0, 0.45);
+    transform: scale(1.05) translateY(-3px);
+}
+
+/* ================= BUTTON TEXT WRAPPER ================= */
+.theme-btn .txt {
+    position: relative;
+    z-index: 1;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .theme-btn.btn-style-one,
+    .theme-btn.btn-style-one1,
+    .theme-btn.btn-style-two {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+    
+    .theme-btn.btn-style-one1.btn-sm,
+    .theme-btn.btn-sm {
+        padding: 6px 15px;
+        font-size: 12px;
+    }
+}
